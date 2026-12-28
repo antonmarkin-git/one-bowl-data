@@ -1,57 +1,149 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "countries": {
     "RU": {
       "name": "Россия",
       "asOf": "2026-10-14",
       "complete": true,
-      "source": { "title": "Россельхознадзор", "url": "https://fsvps.gov.ru/jepizooticheskaja-situacija/rossija/jepidsituacija-po-ptichemu-grippu-v-rossijskoj-federacii/" },
+      "source": {
+        "title": "Россельхознадзор",
+        "url": "https://fsvps.gov.ru/jepizooticheskaja-situacija/rossija/jepidsituacija-po-ptichemu-grippu-v-rossijskoj-federacii/"
+      },
       "regions": []
     },
     "PL": {
       "name": "Польша",
       "asOf": "2026-12-23",
       "complete": true,
-      "source": { "title": "Главная ветеринарная инспекция", "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/hpai" },
+      "source": {
+        "title": "Главная ветеринарная инспекция",
+        "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/hpai"
+      },
       "regions": [
-        { "name": "Западно-Поморское воеводство", "last": "2026-12-19", "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-zachodniopomorskim-/idn:3301" },
-        { "name": "Мазовецкое воеводство", "last": "2026-12-15", "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-mazowieckim-/idn:3295" },
-        { "name": "Варминьско-Мазурское воеводство", "last": "2026-12-14", "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-warminsko-mazurskim/idn:3294" },
-        { "name": "Великопольское воеводство", "last": "2026-12-04", "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-dniu-4-grudnia-2026-r/idn:3288" }
+        {
+          "name": "Западно-Поморское воеводство",
+          "last": "2026-12-19",
+          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-zachodniopomorskim-/idn:3301"
+        },
+        {
+          "name": "Мазовецкое воеводство",
+          "last": "2026-12-15",
+          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-mazowieckim-/idn:3295"
+        },
+        {
+          "name": "Варминьско-Мазурское воеводство",
+          "last": "2026-12-14",
+          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-warminsko-mazurskim/idn:3294"
+        },
+        {
+          "name": "Великопольское воеводство",
+          "last": "2026-12-04",
+          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-dniu-4-grudnia-2026-r/idn:3288"
+        }
       ]
     },
     "DE": {
       "name": "Германия",
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-24",
       "complete": false,
-      "source": { "title": "Институт Фридриха Лёффлера", "url": "https://www.fli.de/de/aktuelles/tierseuchengeschehen/aviaere-influenza-ai-gefluegelpest/karten-zur-klassischen-gefluegelpest/" },
+      "source": {
+        "title": "Институт Фридриха Лёффлера",
+        "url": "https://www.fli.de/de/aktuelles/tierseuchengeschehen/aviaere-influenza-ai-gefluegelpest/karten-zur-klassischen-gefluegelpest/"
+      },
       "regions": [
-        { "name": "Нижняя Саксония", "last": "2026-12-12", "url": "https://nordnews.de/gefluegelpest-ausbruch-in-einem-putenbetrieb-vom-fli-bestaetigt/" },
-        { "name": "Тюрингия", "last": "2026-12-05", "url": "https://www.kreis-eic.de/aktuelles/pressemitteilungen/pressemitteilungen-details/pm-26-158" }
+        {
+          "name": "Мекленбург-Передняя Померания",
+          "last": "2026-12-23",
+          "url": "https://strelitzius.com/2026/12/23/durch-virologische-untersuchung-nachgewiesen-gefluegelpest-im-landkreis-mecklenburgische-seenplatte-ausgebrochen/"
+        },
+        {
+          "name": "Саксония",
+          "last": "2026-12-23",
+          "url": "https://www.gefluegelnews.de/article/geflugelpest-breitet-sich-weiter-aus-aktuelle-falle-im-uberblick"
+        },
+        {
+          "name": "Нижняя Саксония",
+          "last": "2026-12-20",
+          "url": "https://www.gefluegelnews.de/article/geflugelpest-breitet-sich-weiter-aus-aktuelle-falle-im-uberblick"
+        },
+        {
+          "name": "Северный Рейн — Вестфалия",
+          "last": "2026-12-18",
+          "url": "https://www.gefluegelnews.de/article/geflugelpest-breitet-sich-weiter-aus-aktuelle-falle-im-uberblick"
+        },
+        {
+          "name": "Шлезвиг-Гольштейн",
+          "last": "2026-12-09",
+          "url": "https://www.gefluegelnews.de/article/geflugelpest-breitet-sich-weiter-aus-aktuelle-falle-im-uberblick"
+        },
+        {
+          "name": "Тюрингия",
+          "last": "2026-12-05",
+          "url": "https://www.kreis-eic.de/aktuelles/pressemitteilungen/pressemitteilungen-details/pm-26-158"
+        }
       ]
     },
     "GB": {
       "name": "Великобритания",
       "asOf": "2026-12-23",
       "complete": true,
-      "source": { "title": "GOV.UK", "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england" },
+      "source": {
+        "title": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england"
+      },
       "regions": [
-        { "name": "Линкольншир", "last": "2026-12-18", "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england" },
-        { "name": "остров Льюис (Шотландия)", "last": "2026-12-17", "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england" },
-        { "name": "Восточный Йоркшир", "last": "2026-12-12", "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england" },
-        { "name": "Северный Йоркшир", "last": "2026-12-09", "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england" },
-        { "name": "Ланкашир", "last": "2026-11-26", "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england" }
+        {
+          "name": "Линкольншир",
+          "last": "2026-12-18",
+          "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england"
+        },
+        {
+          "name": "остров Льюис (Шотландия)",
+          "last": "2026-12-17",
+          "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england"
+        },
+        {
+          "name": "Восточный Йоркшир",
+          "last": "2026-12-12",
+          "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england"
+        },
+        {
+          "name": "Северный Йоркшир",
+          "last": "2026-12-09",
+          "url": "https://www.gov.uk/government/news/bird-flu-avian-influenza-latest-situation-in-england"
+        }
       ]
     },
     "US": {
       "name": "США",
       "asOf": "2026-12-26",
       "complete": false,
-      "source": { "title": "USDA APHIS", "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks" },
+      "source": {
+        "title": "USDA APHIS",
+        "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks"
+      },
       "regions": [
-        { "name": "Айова", "last": "2026-12-23", "url": "https://www.morningagclips.com/highly-pathogenic-avian-influenza-detected-in-harrison-county/" },
-        { "name": "Висконсин", "last": "2026-12-23", "url": "https://whbl.com/2026/12/23/highly-pathogenic-avian-influenza-confirmed-in-waupaca-county/" }
+        {
+          "name": "Южная Дакота",
+          "last": "2026-12-26",
+          "url": "https://www.newsbreak.com/northeast-radio-sd-news-350560085/5091672965252-highly-pathogenic-avian-influenza-detected-in-five-south-dakota-counties-state-health-department-issues-medical-advisory"
+        },
+        {
+          "name": "Северная Каролина",
+          "last": "2026-12-24",
+          "url": "https://columbuscountynews.com/2026/12/hpai-found-for-first-time-since-2022/"
+        },
+        {
+          "name": "Айова",
+          "last": "2026-12-23",
+          "url": "https://www.morningagclips.com/highly-pathogenic-avian-influenza-detected-in-harrison-county/"
+        },
+        {
+          "name": "Висконсин",
+          "last": "2026-12-23",
+          "url": "https://whbl.com/2026/12/23/highly-pathogenic-avian-influenza-confirmed-in-waupaca-county/"
+        }
       ]
     }
   }
