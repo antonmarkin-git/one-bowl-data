@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "countries": {
     "RU": {
       "name": "Россия",
@@ -14,13 +14,23 @@
     },
     "PL": {
       "name": "Польша",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-31",
       "complete": true,
       "source": {
         "title": "Главная ветеринарная инспекция",
         "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/hpai"
       },
       "regions": [
+        {
+          "name": "Варминьско-Мазурское воеводство",
+          "last": "2026-12-30",
+          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-na-terenie-woj.-warminsko-mazurskiego/idn:3308"
+        },
+        {
+          "name": "Великопольское воеводство",
+          "last": "2026-12-29",
+          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-dwoch-ognisk-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-wielkopolskim-/idn:3307"
+        },
         {
           "name": "Западно-Поморское воеводство",
           "last": "2026-12-19",
@@ -30,28 +40,23 @@
           "name": "Мазовецкое воеводство",
           "last": "2026-12-15",
           "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-mazowieckim-/idn:3295"
-        },
-        {
-          "name": "Варминьско-Мазурское воеводство",
-          "last": "2026-12-14",
-          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-woj.-warminsko-mazurskim/idn:3294"
-        },
-        {
-          "name": "Великопольское воеводство",
-          "last": "2026-12-04",
-          "url": "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-dotyczacy-stwierdzenia-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu-w-dniu-4-grudnia-2026-r/idn:3288"
         }
       ]
     },
     "DE": {
       "name": "Германия",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-31",
       "complete": false,
       "source": {
         "title": "Институт Фридриха Лёффлера",
         "url": "https://www.fli.de/de/aktuelles/tierseuchengeschehen/aviaere-influenza-ai-gefluegelpest/karten-zur-klassischen-gefluegelpest/"
       },
       "regions": [
+        {
+          "name": "Бавария",
+          "last": "2026-12-30",
+          "url": "https://www.lra-aic-fdb.de/aktuelle-ereignisse/landkreis-aichach-friedberg-von-einem-ausbruch-der-gefluegel-pest-im-landkreis-augsburg-betroffen/"
+        },
         {
           "name": "Мекленбург-Передняя Померания",
           "last": "2026-12-23",
@@ -86,7 +91,7 @@
     },
     "GB": {
       "name": "Великобритания",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-30",
       "complete": true,
       "source": {
         "title": "GOV.UK",
@@ -117,7 +122,7 @@
     },
     "US": {
       "name": "США",
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-31",
       "complete": false,
       "source": {
         "title": "USDA APHIS",
@@ -125,9 +130,14 @@
       },
       "regions": [
         {
+          "name": "Арканзас",
+          "last": "2026-12-31",
+          "url": "https://www.triarkradio.com/local-news/highly-pathogenic-avian-influenza-confirmed-in-independence-and-arkansas-counties"
+        },
+        {
           "name": "Южная Дакота",
-          "last": "2026-12-26",
-          "url": "https://www.newsbreak.com/northeast-radio-sd-news-350560085/5091672965252-highly-pathogenic-avian-influenza-detected-in-five-south-dakota-counties-state-health-department-issues-medical-advisory"
+          "last": "2026-12-28",
+          "url": "https://bytewire.news/south-dakota-confirms-5-hpai-cases-december-28-affecting/"
         },
         {
           "name": "Северная Каролина",
@@ -143,6 +153,22 @@
           "name": "Висконсин",
           "last": "2026-12-23",
           "url": "https://whbl.com/2026/12/23/highly-pathogenic-avian-influenza-confirmed-in-waupaca-county/"
+        }
+      ]
+    },
+    "UA": {
+      "name": "Украина",
+      "asOf": "2026-12-28",
+      "complete": false,
+      "source": {
+        "title": "Держпродспоживслужба",
+        "url": "https://dpss.gov.ua/diyalnist/bezpechnist-harchovih-produktiv-ta-veterinarna-medicina/epizootichna-situaciya"
+      },
+      "regions": [
+        {
+          "name": "Николаевская область",
+          "last": "2026-12-21",
+          "url": "https://news.pn/uk/public/354137"
         }
       ]
     }
